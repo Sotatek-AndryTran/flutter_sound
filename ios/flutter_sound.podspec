@@ -13,8 +13,8 @@ A complete api for audio playback and recording. Member of the `Tau` Family. Aud
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Canardoux' => 'larpoux@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'flutter_sound/Sources/flutter_sound/**/*.{h,m,mm}', 'Classes/**/*.swift'
+  s.public_header_files = 'flutter_sound/Sources/flutter_sound/include/**/*.h'
   s.dependency 'Flutter'
   s.platform = :ios, '12.0'
 
